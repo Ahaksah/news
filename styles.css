@@ -1,0 +1,1383 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Microsoft YaHei', Arial, sans-serif;
+    line-height: 1.6;
+    color: #000000; /* 文字颜色改为黑色以适应白色背景 */
+    background-color: #ffffff; /* 背景改为白色 */
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 头部导航样式 - 改为红白渐变 */
+.header {
+    background: linear-gradient(to right, #8B0000, #ffffff);
+    padding: 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+/* 导航栏中的图标 */
+.header-logo {
+    height: 40px;
+    width: auto;
+    object-fit: contain;
+}
+
+.nav-menu ul {
+    display: flex;
+    list-style: none;
+}
+
+.nav-menu ul li {
+    margin-left: 30px;
+}
+
+.nav-menu ul li a {
+    color: #000000; /* 黑色文字以适应浅色背景 */
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.nav-menu ul li a:hover {
+    color: #8B0000;
+    background-color: rgba(139, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+.nav-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.nav-toggle span {
+    width: 25px;
+    height: 3px;
+    background-color: #000000; /* 黑色汉堡菜单以适应浅色背景 */
+    margin: 3px 0;
+    transition: 0.3s;
+}
+
+/* 移动端菜单 */
+.mobile-menu {
+    display: none;
+    background: linear-gradient(to right, #8B0000, #ffffff);
+    padding: 10px 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.mobile-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.mobile-menu ul li {
+    margin: 10px 0;
+}
+
+.mobile-menu ul li a {
+    color: #000000;
+    text-decoration: none;
+    font-size: 1.1rem;
+    padding: 10px 20px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    width: 100%;
+    text-align: center;
+}
+
+.mobile-menu ul li a:hover {
+    color: #8B0000;
+    background-color: rgba(139, 0, 0, 0.1);
+}
+
+/* 团队图标区域 */
+.logo-section {
+    padding: 100px 0 30px;
+    background-color: #ffffff; /* 背景改为白色 */
+    text-align: center;
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.team-logo {
+    width: 250px;   /* 固定宽度 */
+    height: auto;   /* 高度自适应 */
+    object-fit: contain;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+
+/* 团队口号区域 - 保持白色背景 */
+.slogan-section {
+    padding: 30px 0;
+    background-color: #ffffff; /* 白色背景 */
+    text-align: center;
+}
+
+.main-title {
+    color: #8B0000;
+    font-size: 5rem;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 1s ease forwards;
+}
+
+.subtitle {
+    color: #FFD700;      /* 改成金色 */
+    font-size: 1.8rem;   /* 稍微大一点 */
+    font-style: italic;  /* 斜体，显得更活泼 */
+    letter-spacing: 1px; /* 增加字间距 */
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 1s ease 0.3s forwards;
+}
+
+.chinese-subtitle {
+    color: #000000;      /* 改成浅灰色 */
+    font-size: 1.3rem;   /* 字体稍大 */
+    line-height: 1.6;    /* 增加行距，更易读 */
+    font-family: "微软雅黑", sans-serif; /* 改成中文友好的字体 */
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 1s ease 0.6s forwards;
+}
+
+/* 动画关键帧 */
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 动画类 */
+.animate-fade-in {
+    animation: fadeInUp 1s ease forwards;
+}
+
+.animate-fade-in-delay {
+    animation: fadeInUp 1s ease 0.3s forwards;
+}
+
+.animate-fade-in-delay-2 {
+    animation: fadeInUp 1s ease 0.6s forwards;
+}
+
+
+/* 视频区域样式 */
+.video-section {
+    padding: 30px 0 50px;
+    background-color: #ffffff; /* 背景改为白色 */
+    text-align: center;
+}
+
+.video-wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+    border: 2px solid #8B0000;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.video-wrapper video {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* 团队理念区域 */
+.mission-section {
+    padding: 80px 0;
+    background-color: #ffffff; /* 背景改为白色 */
+    text-align: center;
+}
+
+.mission-header {
+    margin-bottom: 50px;
+}
+
+.mission-section h2 {
+    color: #8B0000;
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.divider {
+    width: 80px;
+    height: 4px;
+    background-color: #8B0000;
+    margin: 0 auto;
+    border-radius: 2px;
+}
+
+.mission-content {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.mission-text {
+    font-size: 1.3rem;
+    color: #000000; /* 文字颜色改为黑色 */
+    font-style: italic;  /* 斜体，显得更活泼 */
+    line-height: 1.8;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.mission-values {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.value-card {
+    background-color: #f8f8f8;
+    border-radius: 15px;
+    padding: 30px 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+    flex: 1;
+    min-width: 200px;
+    max-width: 250px;
+    border: 1px solid #8B0000;
+}
+
+.value-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(139, 0, 0, 0.2);
+}
+
+.value-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.value-card h3 {
+    color: #8B0000;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.value-card p {
+    color: #333333;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* 团队规定按钮 */
+.regulations-section {
+    padding: 50px 0;
+    background-color: #ffffff; /* 背景改为白色 */
+    text-align: center;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 40px;
+    background-color: #8B0000;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.5rem;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    border: 2px solid #8B0000; /* 边框改为深红色 */
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.btn:hover {
+    background-color: #ffffff;
+    color: #8B0000;
+    cursor: pointer;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.btn.clicked {
+    transform: scale(0.95);
+    transition: transform 0.1s ease;
+}
+
+/* 服务区域 */
+.services-section {
+    padding: 80px 0;
+    background-color: #ffffff; /* 背景改为白色 */
+}
+
+.services-section h2 {
+    text-align: center;
+    color: #8B0000;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+}
+
+.services-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.service-card {
+    background-color: #f8f8f8; /* 背景改为浅灰色 */
+    padding: 40px 25px;
+    border-radius: 15px;
+    text-align: center;
+    transition: all 0.4s ease;
+    border: 1px solid #8B0000;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    min-width: 200px;
+    max-width: 250px;
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(139, 0, 0, 0.2);
+}
+
+.service-card.active {
+    background-color: #8B0000;
+}
+
+.service-card.active h3,
+.service-card.active p {
+    color: #ffffff;
+}
+
+.service-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(139, 0, 0, 0.1), transparent);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.service-card:hover::before {
+    opacity: 1;
+}
+
+.service-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover .service-icon {
+    transform: scale(1.1);
+}
+
+.service-card h3 {
+    color: #8B0000;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+    transition: color 0.3s ease;
+}
+
+.service-card p {
+    color: #000000; /* 文字颜色改为黑色 */
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+/* 团队成员区域 */
+.team-section {
+    padding: 80px 0;
+    background-color: #ffffff; /* 背景改为白色 */
+}
+
+.team-section h2 {
+    text-align: center;
+    color: #8B0000;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+}
+
+.team-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.team-member {
+    background-color: #f8f8f8; /* 背景改为浅灰色 */
+    padding: 25px 20px;
+    border-radius: 15px;
+    text-align: center;
+    transition: all 0.4s ease;
+    border: 1px solid #8B0000;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    min-width: 180px;
+    max-width: 220px;
+    position: relative;
+    overflow: hidden;
+}
+
+.team-member:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(139, 0, 0, 0.2);
+}
+
+.team-member.active {
+    background-color: #8B0000;
+}
+
+.team-member.active h3,
+.team-member.active .member-position,
+.team-member.active .member-bio {
+    color: #ffffff;
+}
+
+.team-member::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(139, 0, 0, 0.1), transparent);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.team-member:hover::before {
+    opacity: 1;
+}
+
+.member-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #8B0000;
+    margin-bottom: 15px;
+    transition: all 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 15px;
+}
+
+.team-member:hover .member-avatar {
+    transform: scale(1.05) rotate(5deg);
+}
+
+.emoji-avatar {
+    font-size: 2.5rem;
+    line-height: 1;
+}
+
+.team-member h3 {
+    color: #000000; /* 文字颜色改为黑色 */
+    margin-bottom: 8px;
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+
+.member-position {
+    color: #8B0000;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.team-member.active .member-position {
+    color: #ffffff;
+}
+
+.member-bio {
+    color: #333333; /* 文字颜色改为深灰色 */
+    font-size: 0.8rem;
+    margin-bottom: 15px;
+    min-height: 60px;
+    transition: color 0.3s ease;
+}
+
+.member-social {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.social-link {
+    color: #000000; /* 文字颜色改为黑色 */
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-link:hover {
+    transform: translateY(-3px);
+    color: #8B0000;
+}
+
+/* 团队规定内容页面 */
+.regulations-content {
+    padding: 100px 0 50px;
+    background-color: #ffffff; /* 背景改为白色 */
+    min-height: calc(100vh - 150px);
+}
+
+.regulations-content h2 {
+    text-align: center;
+    color: #8B0000;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+}
+
+.regulation-section {
+    background-color: #f8f8f8; /* 背景改为浅灰色 */
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    border-left: 5px solid #8B0000;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.regulation-section h3 {
+    color: #8B0000;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.regulation-section ul {
+    list-style-type: square;
+    padding-left: 20px;
+    color: #000000; /* 文字颜色改为黑色 */
+}
+
+.regulation-section li {
+    margin-bottom: 10px;
+    color: #000000; /* 文字颜色改为黑色 */
+    line-height: 1.8;
+}
+
+.back-link {
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* 项目展示区域 */
+.projects-section {
+    padding: 80px 0;
+    background-color: #ffffff;
+}
+
+.projects-section h2 {
+    text-align: center;
+    color: #8B0000;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+}
+
+.projects-filter {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    background-color: #f8f8f8;
+    color: #000000;
+    border: 1px solid #8B0000;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background-color: #8B0000;
+    color: #ffffff;
+}
+
+.projects-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.project-card {
+    background-color: #f8f8f8;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+    flex: 1;
+    min-width: 250px;
+    max-width: 350px;
+    border: 1px solid #8B0000;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(139, 0, 0, 0.2);
+}
+
+.project-image {
+    height: 200px;
+    background-color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.project-icon {
+    font-size: 5rem;
+}
+
+.project-content {
+    padding: 20px;
+}
+
+.project-content h3 {
+    color: #8B0000;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.project-content p {
+    color: #333333;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag {
+    background-color: #8B0000;
+    color: #ffffff;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+
+/* 实训作业展示区域 */
+.homework-section {
+    padding: 80px 0;
+    background-color: #f8f8f8;
+}
+
+.homework-section h2 {
+    text-align: center;
+    color: #8B0000;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+}
+
+.homework-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.homework-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+    flex: 1;
+    min-width: 250px;
+    max-width: 350px;
+    border: 1px solid #8B0000;
+    cursor: pointer;
+}
+
+.homework-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(139, 0, 0, 0.2);
+}
+
+.homework-image {
+    height: 200px;
+    background-color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.homework-icon {
+    font-size: 5rem;
+}
+
+.homework-content {
+    padding: 20px;
+}
+
+.homework-content h3 {
+    color: #8B0000;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.homework-description {
+    color: #333333;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.homework-features {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.feature-item {
+    color: #333333;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.feature-check {
+    color: #28a745;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.homework-link {
+    color: #8B0000;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.homework-link:hover {
+    color: #5a0000;
+}
+
+.arrow {
+    margin-left: 5px;
+    transition: transform 0.3s ease;
+}
+
+.homework-link:hover .arrow {
+    transform: translateX(5px);
+}
+
+/* 客户评价区域 */
+.testimonials-section {
+    padding: 80px 0;
+    background-color: #f8f8f8;
+}
+
+.testimonials-section h2 {
+    text-align: center;
+    color: #8B0000;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+}
+
+.testimonials-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.testimonial-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+    flex: 1;
+    min-width: 250px;
+    max-width: 350px;
+    border: 1px solid #8B0000;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(139, 0, 0, 0.2);
+}
+
+.testimonial-content p {
+    color: #333333;
+    font-style: italic;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.testimonial-author {
+    display: flex;
+    align-items: center;
+}
+
+.author-avatar {
+    font-size: 2.5rem;
+    margin-right: 15px;
+}
+
+.author-info h4 {
+    color: #8B0000;
+    margin-bottom: 5px;
+}
+
+.author-info p {
+    color: #666666;
+    font-size: 0.9rem;
+}
+
+/* 联系我们区域 */
+.contact-section {
+    padding: 80px 0;
+    background-color: #ffffff;
+}
+
+.contact-section h2 {
+    text-align: center;
+    color: #8B0000;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+}
+
+.contact-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.contact-info {
+    flex: 1;
+    min-width: 300px;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.info-icon {
+    font-size: 2rem;
+    margin-right: 20px;
+    color: #8B0000;
+}
+
+.info-text h3 {
+    color: #8B0000;
+    margin-bottom: 10px;
+}
+
+.info-text p {
+    color: #333333;
+    line-height: 1.6;
+}
+
+.contact-form {
+    flex: 1;
+    min-width: 300px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #8B0000;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #8B0000;
+    box-shadow: 0 0 0 3px rgba(139, 0, 0, 0.1);
+}
+
+.submit-btn {
+    background-color: #8B0000;
+    color: #ffffff;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.submit-btn:hover {
+    background-color: #a52a2a;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(139, 0, 0, 0.2);
+}
+
+/* 返回顶部按钮 */
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background-color: #8B0000;
+    color: #ffffff;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    opacity: 0;
+    visibility: hidden;
+    z-index: 1000;
+}
+
+.back-to-top:hover {
+    background-color: #a52a2a;
+    transform: translateY(-5px);
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* 页脚 */
+.footer {
+    background-color: #8B0000;
+    color: #ffffff;
+    padding: 50px 0 20px;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.footer-logo {
+    flex: 1;
+    min-width: 250px;
+    margin-bottom: 30px;
+}
+
+.footer-logo-img {
+    height: 50px;
+    width: auto;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.footer-logo p {
+    color: #ffffff;
+    font-style: italic;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    flex: 2;
+    min-width: 300px;
+}
+
+.footer-column h3 {
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+    color: #FFD700;
+}
+
+.footer-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-bottom p {
+    color: #ffffff;
+    margin: 0;
+    font-size: 1rem;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-link {
+    color: #ffffff;
+    font-size: 1.5rem;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.social-link:hover {
+    transform: translateY(-3px);
+    color: #FFD700;
+}
+
+/* 响应式设计 */
+@media (max-width: 1200px) {
+    .team-member {
+        min-width: 160px;
+        max-width: 180px;
+    }
+    
+    .member-avatar {
+        width: 90px;
+        height: 90px;
+    }
+    
+    .emoji-avatar {
+        font-size: 2.2rem;
+    }
+    
+    .projects-grid,
+    .testimonials-grid,
+    .contact-content {
+        gap: 20px;
+    }
+    
+    .project-card,
+    .testimonial-card {
+        min-width: 200px;
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 992px) {
+    .team-member {
+        min-width: 140px;
+        max-width: 160px;
+    }
+    
+    .member-avatar {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .emoji-avatar {
+        font-size: 2rem;
+    }
+    
+    .team-member h3 {
+        font-size: 1.1rem;
+    }
+    
+    .member-position {
+        font-size: 0.8rem;
+    }
+    
+    .member-bio {
+        font-size: 0.75rem;
+    }
+    
+    .services-grid,
+    .team-grid,
+    .projects-grid,
+    .testimonials-grid,
+    .mission-values {
+        gap: 15px;
+    }
+    
+    .service-card,
+    .project-card,
+    .testimonial-card,
+    .value-card {
+        min-width: 200px;
+        max-width: 250px;
+    }
+    
+    .contact-content {
+        flex-direction: column;
+    }
+    
+    .contact-info,
+    .contact-form {
+        min-width: 100%;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .footer-links {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: row;
+        padding: 10px 0;
+    }
+    
+    .nav-menu {
+        display: none;
+    }
+    
+    .nav-toggle {
+        display: flex;
+    }
+    
+    .mobile-menu.active {
+        display: block;
+    }
+    
+    .mission-section p {
+        font-size: 1.1rem;
+    }
+    
+    .service-card,
+    .team-member {
+        padding: 20px;
+    }
+    
+    .btn {
+        padding: 12px 30px;
+        font-size: 1rem;
+    }
+    
+    .regulation-section {
+        padding: 20px;
+    }
+    
+    .team-logo {
+        max-height: 150px;
+    }
+    
+    .header-logo {
+        height: 30px;
+    }
+    
+    .main-title {
+        font-size: 2rem;
+    }
+    
+    .subtitle {
+        font-size: 1.2rem;
+    }
+    
+    .chinese-subtitle {
+        font-size: 1rem;
+    }
+    
+    .projects-filter {
+        gap: 10px;
+    }
+    
+    .filter-btn {
+        padding: 8px 15px;
+        font-size: 0.9rem;
+    }
+    
+    .project-content {
+        padding: 15px;
+    }
+    
+    .testimonial-card {
+        padding: 20px;
+    }
+    
+    .form-group input,
+    .form-group textarea {
+        padding: 12px;
+    }
+    
+    .submit-btn {
+        padding: 12px 25px;
+        font-size: 1rem;
+    }
+    
+    .footer-column {
+        min-width: 100%;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .team-grid,
+    .services-grid,
+    .projects-grid,
+    .testimonials-grid,
+    .mission-values {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .team-member,
+    .service-card,
+    .project-card,
+    .testimonial-card,
+    .value-card {
+        min-width: 100%;
+        max-width: 100%;
+    }
+    
+    .container {
+        width: 95%;
+        padding: 0 10px;
+    }
+    
+    .mission-section h2,
+    .services-section h2,
+    .team-section h2,
+    .projects-section h2,
+    .testimonials-section h2,
+    .contact-section h2,
+    .regulations-content h2 {
+        font-size: 2rem;
+    }
+    
+    .regulation-section h3,
+    .project-content h3,
+    .info-text h3,
+    .value-card h3 {
+        font-size: 1.3rem;
+    }
+    
+    .service-card {
+        padding: 30px 15px;
+    }
+    
+    .team-logo {
+        max-height: 120px;
+    }
+    
+    .main-title {
+        font-size: 1.8rem;
+    }
+    
+    .subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .chinese-subtitle {
+        font-size: 0.9rem;
+    }
+    
+    .mission-text {
+        font-size: 1.1rem;
+    }
+    
+    .projects-filter {
+        justify-content: center;
+    }
+    
+    .filter-btn {
+        margin: 5px;
+    }
+    
+    .project-icon {
+        font-size: 3rem;
+    }
+    
+    .info-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .info-icon {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+    
+    .back-to-top {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+        bottom: 20px;
+        right: 20px;
+    }
+}

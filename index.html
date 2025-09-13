@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人民的团队</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <!-- 将文本标题替换为图标 -->
+                <img src="top.png" alt="人民的团队" class="header-logo">
+            </div>
+            <!-- 桌面导航 -->
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#home">首页</a></li>
+                    <li><a href="#services">服务</a></li>
+                    <li><a href="#team">团队</a></li>
+                    <li><a href="#projects">项目展示</a></li>
+                    <li><a href="#homework">实训作业</a></li>
+                    <li><a href="#contact">联系我们</a></li>
+                </ul>
+            </nav>
+            <!-- 移动端菜单按钮 -->
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <!-- 移动端导航菜单 -->
+        <div id="mobile-menu" class="mobile-menu">
+            <div class="container">
+                <ul>
+                    <li><a href="#home">首页</a></li>
+                    <li><a href="#services">服务</a></li>
+                    <li><a href="#team">团队</a></li>
+                    <li><a href="#projects">项目展示</a></li>
+                    <li><a href="#homework">实训作业</a></li>
+                    <li><a href="#contact">联系我们</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- 团队图标/加载图标 -->
+    <section class="logo-section">
+        <div class="container">
+            <div class="logo-container">
+                <img src="top.png" alt="人民的团队" class="team-logo">
+            </div>
+        </div>
+    </section>
+
+    <!-- 团队口号 -->
+    <section class="slogan-section">
+        <div class="container">
+            <h1 class="main-title animate-fade-in">人民的团队</h1>
+            <h2 class="subtitle animate-fade-in-delay">Code for the people, AI with heart.</h2>
+            <h3 class="chinese-subtitle animate-fade-in-delay-2">代码为人民而写，AI以初心而行</h3>
+        </div>
+    </section>
+
+    <!-- 视频播放区域 -->
+    <section class="video-section" id="home">
+        <div class="container">
+            <div class="video-wrapper">
+                <video controls width="100%" height="auto">
+                    <source src="mv.mp4" type="video/mp4">
+                    您的浏览器不支持视频播放。
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- 团队理念 -->
+    <section class="mission-section" id="mission">
+        <div class="container">
+            <div class="mission-header">
+                <h2>我们的理念</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="mission-content">
+                <p class="mission-text">代码为人民而写，我们致力于创造有价值，有意义的技术解决方案；AI以初心而行，用技术温暖世界，让人工智能能更好地服务人类。</p>
+                <div class="mission-values">
+                    <div class="value-card">
+                        <div class="value-icon">💡</div>
+                        <h3>创新</h3>
+                        <p>不断探索新技术，推动技术进步</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">🤝</div>
+                        <h3>协作</h3>
+                        <p>团队合作，共同实现目标</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">🎯</div>
+                        <h3>专注</h3>
+                        <p>专注核心领域，追求卓越品质</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 团队内部管理规定按钮 -->
+    <section class="regulations-section">
+        <div class="container">
+            <a href="regulations.html" class="btn">团队内部管理规定</a>
+        </div>
+    </section>
+
+    <!-- 我们能做什么 -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <h2>我们能做什么</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>Web开发</h3>
+                    <p>提供现代化的Web应用开发服务，包括前端和后端解决方案。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3>移动应用</h3>
+                    <p>开发跨平台的移动应用程序，覆盖iOS和Android平台。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🤖</div>
+                    <h3>人工智能</h3>
+                    <p>利用AI技术为企业提供智能化解决方案。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>数据分析</h3>
+                    <p>帮助企业分析数据，提供有价值的商业洞察。</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">☁️</div>
+                    <h3>云服务</h3>
+                    <p>提供云计算解决方案，包括云架构设计和部署。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 团队成员介绍 -->
+    <section class="team-section" id="team">
+        <div class="container">
+            <h2>团队成员</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <div class="emoji-avatar">👩‍🦰</div>
+                    </div>
+                    <h3>李鑫磊</h3>
+                    <p class="member-position">组长</p>
+                    <p class="member-bio">负责整体协调和时间把控，确保团队高效运作，具有丰富的项目管理经验和卓越的领导能力。</p>
+                    <div class="member-social">
+                        <a href="#" class="social-link">📧</a>
+                        <a href="#" class="social-link">🔗</a>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <div class="emoji-avatar">👱</div>
+                    </div>
+                    <h3>李培凌</h3>
+                    <p class="member-position">技术支持</p>
+                    <p class="member-bio">负责技术方向和技术问题解决，拥有深厚的技术功底和丰富的开发经验，是团队的技术核心。</p>
+                    <div class="member-social">
+                        <a href="#" class="social-link">📧</a>
+                        <a href="#" class="social-link">🔗</a>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <div class="emoji-avatar">🧑</div>
+                    </div>
+                    <h3>王文豪</h3>
+                    <p class="member-position">普通成员</p>
+                    <p class="member-bio">负责各自模块任务，按时完成分配工作，具有良好的执行力和团队协作精神。</p>
+                    <div class="member-social">
+                        <a href="#" class="social-link">📧</a>
+                        <a href="#" class="social-link">🔗</a>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <div class="emoji-avatar">👧</div>
+                    </div>
+                    <h3>王琪钰</h3>
+                    <p class="member-position">普通成员</p>
+                    <p class="member-bio">负责各自模块任务，按时完成分配工作，注重细节和质量，是团队的可靠成员。</p>
+                    <div class="member-social">
+                        <a href="#" class="social-link">📧</a>
+                        <a href="#" class="social-link">🔗</a>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <div class="emoji-avatar">🍪</div>
+                    </div>
+                    <h3>邓诗雨</h3>
+                    <p class="member-position">普通成员</p>
+                    <p class="member-bio">负责各自模块任务，按时完成分配工作，具有创新思维和积极的工作态度。</p>
+                    <div class="member-social">
+                        <a href="#" class="social-link">📧</a>
+                        <a href="#" class="social-link">🔗</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目展示 -->
+    <section class="projects-section" id="projects">
+        <div class="container">
+            <h2>项目展示</h2>
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">全部项目</button>
+                <button class="filter-btn" data-filter="web">Web开发</button>
+                <button class="filter-btn" data-filter="mobile">移动应用</button>
+                <button class="filter-btn" data-filter="ai">人工智能</button>
+                <button class="filter-btn" data-filter="data">数据分析</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <div class="project-icon">💻</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>企业管理系统</h3>
+                        <p>为某制造企业开发的综合管理系统，包含生产计划、库存管理、销售跟踪等功能模块。</p>
+                        <div class="project-tags">
+                            <span class="tag">Web开发</span>
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="mobile">
+                    <div class="project-image">
+                        <div class="project-icon">📱</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>健康管理App</h3>
+                        <p>一款专注于个人健康管理的移动应用，提供运动记录、饮食分析、健康建议等功能。</p>
+                        <div class="project-tags">
+                            <span class="tag">移动应用</span>
+                            <span class="tag">React Native</span>
+                            <span class="tag">Firebase</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="ai">
+                    <div class="project-image">
+                        <div class="project-icon">🤖</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>智能客服系统</h3>
+                        <p>基于自然语言处理技术开发的智能客服系统，能够自动回答用户常见问题。</p>
+                        <div class="project-tags">
+                            <span class="tag">人工智能</span>
+                            <span class="tag">NLP</span>
+                            <span class="tag">机器学习</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="data">
+                    <div class="project-image">
+                        <div class="project-icon">📊</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>销售数据分析平台</h3>
+                        <p>为企业提供销售数据可视化分析平台，帮助管理层做出更明智的商业决策。</p>
+                        <div class="project-tags">
+                            <span class="tag">数据分析</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Tableau</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <div class="project-icon">☁️</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>云存储解决方案</h3>
+                        <p>为企业提供安全可靠的云存储服务，支持多平台访问和文件同步功能。</p>
+                        <div class="project-tags">
+                            <span class="tag">Web开发</span>
+                            <span class="tag">AWS</span>
+                            <span class="tag">Docker</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="ai">
+                    <div class="project-image">
+                        <div class="project-icon">🔒</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>图像识别安全系统</h3>
+                        <p>基于计算机视觉技术开发的安全监控系统，能够自动识别异常行为并报警。</p>
+                        <div class="project-tags">
+                            <span class="tag">人工智能</span>
+                            <span class="tag">计算机视觉</span>
+                            <span class="tag">OpenCV</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 实训作业展示 -->
+    <section class="homework-section" id="homework">
+        <div class="container">
+            <h2>实训作业展示</h2>
+            <div class="homework-grid">
+                <!-- 聊天室模块 -->
+                <div class="homework-card">
+                    <div class="homework-image">
+                        <div class="homework-icon">💬</div>
+                    </div>
+                    <div class="homework-content">
+                        <h3>来聊聊吧</h3>
+                        <p class="homework-description">将大模型能力集成到聊天系统中，开发智能聊天助手，能和好友痛快畅聊，更有超多功能等你来体验。</p>
+                        <ul class="homework-features">
+                            <li class="feature-item">
+                                <span class="feature-check">✓</span>
+                                虚拟空间:沉浸式聊天体验
+                            </li>
+                            <li class="feature-item">
+                                <span class="feature-check">✓</span>
+                                人脸识别:更方便的登录方式
+                            </li>
+                            <li class="feature-item">
+                                <span class="feature-check">✓</span>
+                                超多功能：天气、日历、电影、音乐等
+                            </li>
+                        </ul>
+                        <a href="https://eqr5y2acpdjo.ngrok.xiaomiqiu123.top" class="homework-link" target="_blank">点击畅聊 <span class="arrow">→</span></a>
+                    </div>
+                </div>
+
+                <!-- 游戏模块 -->
+                <div class="homework-card">
+                    <div class="homework-image">
+                        <div class="homework-icon">🎮</div>
+                    </div>
+                    <div class="homework-content">
+                        <h3>楚门的世界</h3>
+                        <p class="homework-description">一款超好玩的3D自由探索小游戏，不输于其他开放世界游戏哦，快叫上你的小伙伴一起来玩吧🤩</p>
+                        <ul class="homework-features">
+                            <li class="feature-item">
+                                <span class="feature-check">✓</span>
+                                两种模式: AI+局域网玩家🤖
+                            </li>
+                            <li class="feature-item">
+                                <span class="feature-check">✓</span>
+                                联机必备:支持多人实时对战🤞
+                            </li>
+                            <li class="feature-item">
+                                <span class="feature-check">✓</span>
+                                功能丰富:可以聊天，听音乐，查天气，看电影🤡
+                            </li>
+                        </ul>
+                        <a href="http://ueval6mwelfu.ngrok.xiaomiqiu123.top" class="homework-link" target="_blank">点击游玩 <span class="arrow">→</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 客户评价 -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2>客户评价</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"人民的团队为我们开发的企业管理系统极大地提高了我们的工作效率，团队响应迅速，技术实力强大。"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👨‍💼</div>
+                        <div class="author-info">
+                            <h4>张总</h4>
+                            <p>某制造企业 CEO</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"与人民的团队合作非常愉快，他们开发的健康管理App用户体验优秀，功能完善，深受我们用户喜爱。"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👩‍💼</div>
+                        <div class="author-info">
+                            <h4>李经理</h4>
+                            <p>某互联网公司 产品经理</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"人民的团队的智能客服系统帮助我们节省了大量人力成本，AI技术的应用效果超出预期，值得推荐。"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👨‍💻</div>
+                        <div class="author-info">
+                            <h4>王博士</h4>
+                            <p>某科技公司 技术总监</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2>联系我们</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div class="info-text">
+                            <h3>团队地址</h3>
+                            <p>四川省宜宾市某理工大学高级工作室</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📞</div>
+                        <div class="info-text">
+                            <h3>联系电话</h3>
+                            <p>+86 138-8888-8888</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">✉️</div>
+                        <div class="info-text">
+                            <h3>电子邮箱</h3>
+                            <p>contact@peoplesteam.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">🌐</div>
+                        <div class="info-text">
+                            <h3>官方网站</h3>
+                            <p>www.peoplesteam.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="您的姓名" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="您的邮箱" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="主题" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="消息内容" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">发送消息</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="top.png" alt="人民的团队" class="footer-logo-img">
+                    <p>代码为人民而写，AI以初心而行</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h3>快速链接</h3>
+                        <ul>
+                            <li><a href="#home">首页</a></li>
+                            <li><a href="#mission">理念</a></li>
+                            <li><a href="#services">服务</a></li>
+                            <li><a href="#team">团队</a></li>
+                            <li><a href="#contact">联系我们</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>我们的服务</h3>
+                        <ul>
+                            <li><a href="#services">Web开发</a></li>
+                            <li><a href="#services">移动应用</a></li>
+                            <li><a href="#services">人工智能</a></li>
+                            <li><a href="#services">数据分析</a></li>
+                            <li><a href="#services">云服务</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>联系方式</h3>
+                        <ul>
+                            <li>📍 四川省宜宾市</li>
+                            <li>📞 +86 138-8888-8888</li>
+                            <li>✉️ contact@peoplesteam.com</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 人民的团队. 保留所有权利.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link">📘</a>
+                    <a href="#" class="social-link">📱</a>
+                    <a href="#" class="social-link">📸</a>
+                    <a href="#" class="social-link">📧</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+    <!-- 返回顶部按钮 -->
+    <button id="backToTop" class="back-to-top">
+        <span>↑</span>
+    </button>
+</body>
+</html>
